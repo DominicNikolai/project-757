@@ -28,10 +28,10 @@ export default defineConfig({
       fallbacks: ['sans-serif'],
     },
   ],
-  base: import.meta.env.DEV ? undefined : '/project-239/',
+  base: import.meta.env.DEV ? undefined : '/project-757/',
   site: import.meta.env.DEV
     ? 'http://127.0.0.1:4321/'
-    : 'https://dominicnikolai.github.io/project-239/',
+    : 'https://dominicnikolai.github.io/project-757/',
 
   integrations: [react()],
 });
