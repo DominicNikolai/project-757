@@ -1,0 +1,11 @@
+node_modules
+dist
+.tmp
+.cache
+.opencode
+pnpm-lock.yaml
+yarn.lock
+bun.lock
+bun.lockb
+package-lock.json
+.astro
